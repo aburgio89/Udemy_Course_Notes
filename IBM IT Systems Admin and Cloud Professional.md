@@ -92,13 +92,16 @@ Quick terminology:
 > **Extra** - Learn and practice these networking commands: 
 `nslookup` `ping` `telnet` `curl`
 
-
+User reports  --> "Did it work?"
+vs.
+Monitoring reports --> "Is the service running?"
+* Which client failed? From which location? Using which name? Can others connect?
 <!--stackedit_data:
-eyJoaXN0b3J5IjpbNTY5NjUzOTM3LDk1NDQ2NjgxMCwxMjA2Nj
-c4MzM3LC0xMTE3ODM0MTQsNTI5NDI0MjUsLTE5OTE2MTQwNywx
-MTI3MTYzNTgxLC0xNTk4OTIzMDcsOTk5NTkyNTA0LC0xODkzNz
-c0NzQ4LDI4ODk3ODcwNSwtMTMyNDM1NDcxMywtMzgyNTk1Njg5
-LDk4NzgzMDQ5NSwyMDc0MTY2MTI5LDE1NTA0NDEzNyw2MjY1OD
-Y5NzksNjAxMTExMTE3LC00OTY1MzMzNjQsLTE4OTIxNzczMjVd
-fQ==
+eyJoaXN0b3J5IjpbMTU1MjY2ODUzMyw5NTQ0NjY4MTAsMTIwNj
+Y3ODMzNywtMTExNzgzNDE0LDUyOTQyNDI1LC0xOTkxNjE0MDcs
+MTEyNzE2MzU4MSwtMTU5ODkyMzA3LDk5OTU5MjUwNCwtMTg5Mz
+c3NDc0OCwyODg5Nzg3MDUsLTEzMjQzNTQ3MTMsLTM4MjU5NTY4
+OSw5ODc4MzA0OTUsMjA3NDE2NjEyOSwxNTUwNDQxMzcsNjI2NT
+g2OTc5LDYwMTExMTExNywtNDk2NTMzMzY0LC0xODkyMTc3MzI1
+XX0=
 -->
