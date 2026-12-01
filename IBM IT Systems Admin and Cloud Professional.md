@@ -76,6 +76,7 @@ Quick terminology:
 * **Client-server exchange**: A request from a client paired with an answer from a server. 
 * **Acknowledgement**: The far end's answer to a client's opening connection request. 
 	* No error message =/= acknowledgement. 
+* Migrating a host from Windows to Linux or cloud can change a service's IP address, network, or name. 
 
 **Common ports to memorize:**
 | Port | Protocol | Service | Use
@@ -101,11 +102,11 @@ Monitoring reports --> "Is the service running?"
 * Can others connect?
 
 <!--stackedit_data:
-eyJoaXN0b3J5IjpbLTIwMTk2NjIxNjUsOTU0NDY2ODEwLDEyMD
-Y2NzgzMzcsLTExMTc4MzQxNCw1Mjk0MjQyNSwtMTk5MTYxNDA3
-LDExMjcxNjM1ODEsLTE1OTg5MjMwNyw5OTk1OTI1MDQsLTE4OT
-M3NzQ3NDgsMjg4OTc4NzA1LC0xMzI0MzU0NzEzLC0zODI1OTU2
-ODksOTg3ODMwNDk1LDIwNzQxNjYxMjksMTU1MDQ0MTM3LDYyNj
-U4Njk3OSw2MDExMTExMTcsLTQ5NjUzMzM2NCwtMTg5MjE3NzMy
-NV19
+eyJoaXN0b3J5IjpbMTk2NTYwNjY3OSwtMjAxOTY2MjE2NSw5NT
+Q0NjY4MTAsMTIwNjY3ODMzNywtMTExNzgzNDE0LDUyOTQyNDI1
+LC0xOTkxNjE0MDcsMTEyNzE2MzU4MSwtMTU5ODkyMzA3LDk5OT
+U5MjUwNCwtMTg5Mzc3NDc0OCwyODg5Nzg3MDUsLTEzMjQzNTQ3
+MTMsLTM4MjU5NTY4OSw5ODc4MzA0OTUsMjA3NDE2NjEyOSwxNT
+UwNDQxMzcsNjI2NTg2OTc5LDYwMTExMTExNywtNDk2NTMzMzY0
+XX0=
 -->
