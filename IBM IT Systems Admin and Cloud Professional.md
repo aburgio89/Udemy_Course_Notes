@@ -95,13 +95,17 @@ Quick terminology:
 User reports  --> "Did it work?"
 vs.
 Monitoring reports --> "Is the service running?"
-* Which client failed? From which location? Using which name? Can others connect?
+* Which client failed? 
+* From which location? 
+* Using which name? 
+* Can others connect?
+
 <!--stackedit_data:
-eyJoaXN0b3J5IjpbMTU1MjY2ODUzMyw5NTQ0NjY4MTAsMTIwNj
-Y3ODMzNywtMTExNzgzNDE0LDUyOTQyNDI1LC0xOTkxNjE0MDcs
-MTEyNzE2MzU4MSwtMTU5ODkyMzA3LDk5OTU5MjUwNCwtMTg5Mz
-c3NDc0OCwyODg5Nzg3MDUsLTEzMjQzNTQ3MTMsLTM4MjU5NTY4
-OSw5ODc4MzA0OTUsMjA3NDE2NjEyOSwxNTUwNDQxMzcsNjI2NT
-g2OTc5LDYwMTExMTExNywtNDk2NTMzMzY0LC0xODkyMTc3MzI1
-XX0=
+eyJoaXN0b3J5IjpbLTIwMTk2NjIxNjUsOTU0NDY2ODEwLDEyMD
+Y2NzgzMzcsLTExMTc4MzQxNCw1Mjk0MjQyNSwtMTk5MTYxNDA3
+LDExMjcxNjM1ODEsLTE1OTg5MjMwNyw5OTk1OTI1MDQsLTE4OT
+M3NzQ3NDgsMjg4OTc4NzA1LC0xMzI0MzU0NzEzLC0zODI1OTU2
+ODksOTg3ODMwNDk1LDIwNzQxNjYxMjksMTU1MDQ0MTM3LDYyNj
+U4Njk3OSw2MDExMTExMTcsLTQ5NjUzMzM2NCwtMTg5MjE3NzMy
+NV19
 -->
