@@ -103,14 +103,19 @@ Monitoring reports --> "Is the service running?"
 
 **Connectivity troubleshooting sequence**:
 1. Physical/Link -> Is it plugged in? Is the Wi-fi connected?
-2. Local IP config -> Does 
+2. Local IP config -> Does the host have a valid IP and does it match the intended IP?
+3. Loopback -> 
+4. Default gateway ->
+5. External IP ->
+6. DNS ->
+7. Path/application ->
 
 <!--stackedit_data:
-eyJoaXN0b3J5IjpbLTE0Nzk1MDM5NSwxOTY1NjA2Njc5LC0yMD
-E5NjYyMTY1LDk1NDQ2NjgxMCwxMjA2Njc4MzM3LC0xMTE3ODM0
-MTQsNTI5NDI0MjUsLTE5OTE2MTQwNywxMTI3MTYzNTgxLC0xNT
-k4OTIzMDcsOTk5NTkyNTA0LC0xODkzNzc0NzQ4LDI4ODk3ODcw
-NSwtMTMyNDM1NDcxMywtMzgyNTk1Njg5LDk4NzgzMDQ5NSwyMD
-c0MTY2MTI5LDE1NTA0NDEzNyw2MjY1ODY5NzksNjAxMTExMTE3
-XX0=
+eyJoaXN0b3J5IjpbLTE4MjY3NzQ1MjMsMTk2NTYwNjY3OSwtMj
+AxOTY2MjE2NSw5NTQ0NjY4MTAsMTIwNjY3ODMzNywtMTExNzgz
+NDE0LDUyOTQyNDI1LC0xOTkxNjE0MDcsMTEyNzE2MzU4MSwtMT
+U5ODkyMzA3LDk5OTU5MjUwNCwtMTg5Mzc3NDc0OCwyODg5Nzg3
+MDUsLTEzMjQzNTQ3MTMsLTM4MjU5NTY4OSw5ODc4MzA0OTUsMj
+A3NDE2NjEyOSwxNTUwNDQxMzcsNjI2NTg2OTc5LDYwMTExMTEx
+N119
 -->
