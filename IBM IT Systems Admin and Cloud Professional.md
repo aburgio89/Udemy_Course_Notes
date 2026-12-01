@@ -110,8 +110,9 @@ Monitoring reports --> "Is the service running?"
 6. DNS -> Ping or `nslookup` a hostname like `google.com`. If the IP works but the name fails, it's a DNS problem.
 7. Path/application -> Use `tracert` or `traceroute` and check a specific port or service. 
 
+
 <!--stackedit_data:
-eyJoaXN0b3J5IjpbLTExOTE3NTM2NSwtMjAxMjM4OTc3OCwxOT
+eyJoaXN0b3J5IjpbLTgyNDc5MDM1OSwtMjAxMjM4OTc3OCwxOT
 Y1NjA2Njc5LC0yMDE5NjYyMTY1LDk1NDQ2NjgxMCwxMjA2Njc4
 MzM3LC0xMTE3ODM0MTQsNTI5NDI0MjUsLTE5OTE2MTQwNywxMT
 I3MTYzNTgxLC0xNTk4OTIzMDcsOTk5NTkyNTA0LC0xODkzNzc0
