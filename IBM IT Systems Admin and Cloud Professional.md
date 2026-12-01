@@ -73,6 +73,8 @@ Quick terminology:
 	* Does the service respond correctly?
 * Connectivity Record: A record of each condition checked, the result and any gaps still unresolved. 
 	* Keep results separate: Host result, process result, listening result, client-side result. Colleagues should be able to repeat the diagnosis.
+* **Client-server exchange**: A request from a client paired with an answer from a server. 
+* **Acknowledgement**: The far end's answer to a client's opening connection request. 
 
 **Common ports to memorize:**
 | Port | Protocol | Service | Use
@@ -91,11 +93,11 @@ Quick terminology:
 
 
 <!--stackedit_data:
-eyJoaXN0b3J5IjpbLTExMTc4MzQxNCw1Mjk0MjQyNSwtMTk5MT
-YxNDA3LDExMjcxNjM1ODEsLTE1OTg5MjMwNyw5OTk1OTI1MDQs
-LTE4OTM3NzQ3NDgsMjg4OTc4NzA1LC0xMzI0MzU0NzEzLC0zOD
-I1OTU2ODksOTg3ODMwNDk1LDIwNzQxNjYxMjksMTU1MDQ0MTM3
-LDYyNjU4Njk3OSw2MDExMTExMTcsLTQ5NjUzMzM2NCwtMTg5Mj
-E3NzMyNSwtNjYxOTU4NzI5LC04MDkyMjk0MzIsNzIwODg5NV19
-
+eyJoaXN0b3J5IjpbMTIwNjY3ODMzNywtMTExNzgzNDE0LDUyOT
+QyNDI1LC0xOTkxNjE0MDcsMTEyNzE2MzU4MSwtMTU5ODkyMzA3
+LDk5OTU5MjUwNCwtMTg5Mzc3NDc0OCwyODg5Nzg3MDUsLTEzMj
+QzNTQ3MTMsLTM4MjU5NTY4OSw5ODc4MzA0OTUsMjA3NDE2NjEy
+OSwxNTUwNDQxMzcsNjI2NTg2OTc5LDYwMTExMTExNywtNDk2NT
+MzMzY0LC0xODkyMTc3MzI1LC02NjE5NTg3MjksLTgwOTIyOTQz
+Ml19
 -->
