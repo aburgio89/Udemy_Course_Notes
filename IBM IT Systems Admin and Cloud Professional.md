@@ -105,17 +105,17 @@ Monitoring reports --> "Is the service running?"
 1. Physical/Link -> Is it plugged in? Is the Wi-fi connected?
 2. Local IP config -> Run `ipconfig` to identify the IP address and port matches the intended address/port. 
 3. Loopback -> Ping the host from the host itself to ensure the machine's own network stack works. 
-4. Default gateway -> 
-5. External IP ->
+4. Default gateway -> Ping the router to ensure the local network is reachable.
+5. External IP -> Ping an external IP
 6. DNS ->
 7. Path/application ->
 
 <!--stackedit_data:
-eyJoaXN0b3J5IjpbMTAyNTgwMTA1NSwxOTY1NjA2Njc5LC0yMD
-E5NjYyMTY1LDk1NDQ2NjgxMCwxMjA2Njc4MzM3LC0xMTE3ODM0
-MTQsNTI5NDI0MjUsLTE5OTE2MTQwNywxMTI3MTYzNTgxLC0xNT
-k4OTIzMDcsOTk5NTkyNTA0LC0xODkzNzc0NzQ4LDI4ODk3ODcw
-NSwtMTMyNDM1NDcxMywtMzgyNTk1Njg5LDk4NzgzMDQ5NSwyMD
-c0MTY2MTI5LDE1NTA0NDEzNyw2MjY1ODY5NzksNjAxMTExMTE3
-XX0=
+eyJoaXN0b3J5IjpbLTIwMTIzODk3NzgsMTk2NTYwNjY3OSwtMj
+AxOTY2MjE2NSw5NTQ0NjY4MTAsMTIwNjY3ODMzNywtMTExNzgz
+NDE0LDUyOTQyNDI1LC0xOTkxNjE0MDcsMTEyNzE2MzU4MSwtMT
+U5ODkyMzA3LDk5OTU5MjUwNCwtMTg5Mzc3NDc0OCwyODg5Nzg3
+MDUsLTEzMjQzNTQ3MTMsLTM4MjU5NTY4OSw5ODc4MzA0OTUsMj
+A3NDE2NjEyOSwxNTUwNDQxMzcsNjI2NTg2OTc5LDYwMTExMTEx
+N119
 -->
