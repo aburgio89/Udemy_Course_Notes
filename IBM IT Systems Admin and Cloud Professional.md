@@ -75,6 +75,7 @@ Quick terminology:
 	* Keep results separate: Host result, process result, listening result, client-side result. Colleagues should be able to repeat the diagnosis.
 * **Client-server exchange**: A request from a client paired with an answer from a server. 
 * **Acknowledgement**: The far end's answer to a client's opening connection request. 
+	* No error message =/= acknowledgement. 
 
 **Common ports to memorize:**
 | Port | Protocol | Service | Use
@@ -93,11 +94,11 @@ Quick terminology:
 
 
 <!--stackedit_data:
-eyJoaXN0b3J5IjpbMTIwNjY3ODMzNywtMTExNzgzNDE0LDUyOT
-QyNDI1LC0xOTkxNjE0MDcsMTEyNzE2MzU4MSwtMTU5ODkyMzA3
-LDk5OTU5MjUwNCwtMTg5Mzc3NDc0OCwyODg5Nzg3MDUsLTEzMj
-QzNTQ3MTMsLTM4MjU5NTY4OSw5ODc4MzA0OTUsMjA3NDE2NjEy
-OSwxNTUwNDQxMzcsNjI2NTg2OTc5LDYwMTExMTExNywtNDk2NT
-MzMzY0LC0xODkyMTc3MzI1LC02NjE5NTg3MjksLTgwOTIyOTQz
-Ml19
+eyJoaXN0b3J5IjpbOTU0NDY2ODEwLDEyMDY2NzgzMzcsLTExMT
+c4MzQxNCw1Mjk0MjQyNSwtMTk5MTYxNDA3LDExMjcxNjM1ODEs
+LTE1OTg5MjMwNyw5OTk1OTI1MDQsLTE4OTM3NzQ3NDgsMjg4OT
+c4NzA1LC0xMzI0MzU0NzEzLC0zODI1OTU2ODksOTg3ODMwNDk1
+LDIwNzQxNjYxMjksMTU1MDQ0MTM3LDYyNjU4Njk3OSw2MDExMT
+ExMTcsLTQ5NjUzMzM2NCwtMTg5MjE3NzMyNSwtNjYxOTU4NzI5
+XX0=
 -->
