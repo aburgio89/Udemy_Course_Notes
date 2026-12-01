@@ -101,12 +101,16 @@ Monitoring reports --> "Is the service running?"
 * Using which name? 
 * Can others connect?
 
+**Connectivity troubleshooting sequence**:
+1. Physical/Link -> Is it plugged in? Is the Wi-fi connected?
+2. Local IP config -> Does 
+
 <!--stackedit_data:
-eyJoaXN0b3J5IjpbMTk2NTYwNjY3OSwtMjAxOTY2MjE2NSw5NT
-Q0NjY4MTAsMTIwNjY3ODMzNywtMTExNzgzNDE0LDUyOTQyNDI1
-LC0xOTkxNjE0MDcsMTEyNzE2MzU4MSwtMTU5ODkyMzA3LDk5OT
-U5MjUwNCwtMTg5Mzc3NDc0OCwyODg5Nzg3MDUsLTEzMjQzNTQ3
-MTMsLTM4MjU5NTY4OSw5ODc4MzA0OTUsMjA3NDE2NjEyOSwxNT
-UwNDQxMzcsNjI2NTg2OTc5LDYwMTExMTExNywtNDk2NTMzMzY0
+eyJoaXN0b3J5IjpbLTE0Nzk1MDM5NSwxOTY1NjA2Njc5LC0yMD
+E5NjYyMTY1LDk1NDQ2NjgxMCwxMjA2Njc4MzM3LC0xMTE3ODM0
+MTQsNTI5NDI0MjUsLTE5OTE2MTQwNywxMTI3MTYzNTgxLC0xNT
+k4OTIzMDcsOTk5NTkyNTA0LC0xODkzNzc0NzQ4LDI4ODk3ODcw
+NSwtMTMyNDM1NDcxMywtMzgyNTk1Njg5LDk4NzgzMDQ5NSwyMD
+c0MTY2MTI5LDE1NTA0NDEzNyw2MjY1ODY5NzksNjAxMTExMTE3
 XX0=
 -->
