@@ -101,7 +101,7 @@ Monitoring reports --> "Is the service running?"
 * Using which name? 
 * Can others connect?
 
-**Connectivity troubleshooting sequence**:
+**Connectivity troubleshooting sequence (general guideline)**:
 1. Physical/Link -> Is it plugged in? Is the Wi-fi connected?
 2. Local IP config -> Run `ipconfig` to identify the IP address and port matches the intended address/port. 
 3. Loopback -> Ping the host from the host itself to ensure the machine's own network stack works. 
@@ -110,13 +110,16 @@ Monitoring reports --> "Is the service running?"
 6. DNS -> Ping or `nslookup` a hostname like `google.com`. If the IP works but the name fails, it's a DNS problem.
 7. Path/application -> Use `tracert` or `traceroute` and check a specific port or service. 
 
-
+Questioning users productively:
+* Identify the exact URL or name the user entered. 
+* Ask what exactly the user is seeing: a timeout, certificate warning, error page, or a blank page.
+* Ask where the user is located for access: in office, at home, o
 <!--stackedit_data:
-eyJoaXN0b3J5IjpbLTgyNDc5MDM1OSwtMjAxMjM4OTc3OCwxOT
-Y1NjA2Njc5LC0yMDE5NjYyMTY1LDk1NDQ2NjgxMCwxMjA2Njc4
-MzM3LC0xMTE3ODM0MTQsNTI5NDI0MjUsLTE5OTE2MTQwNywxMT
-I3MTYzNTgxLC0xNTk4OTIzMDcsOTk5NTkyNTA0LC0xODkzNzc0
-NzQ4LDI4ODk3ODcwNSwtMTMyNDM1NDcxMywtMzgyNTk1Njg5LD
-k4NzgzMDQ5NSwyMDc0MTY2MTI5LDE1NTA0NDEzNyw2MjY1ODY5
-NzldfQ==
+eyJoaXN0b3J5IjpbLTE5MzQ1NDQ2NDgsLTgyNDc5MDM1OSwtMj
+AxMjM4OTc3OCwxOTY1NjA2Njc5LC0yMDE5NjYyMTY1LDk1NDQ2
+NjgxMCwxMjA2Njc4MzM3LC0xMTE3ODM0MTQsNTI5NDI0MjUsLT
+E5OTE2MTQwNywxMTI3MTYzNTgxLC0xNTk4OTIzMDcsOTk5NTky
+NTA0LC0xODkzNzc0NzQ4LDI4ODk3ODcwNSwtMTMyNDM1NDcxMy
+wtMzgyNTk1Njg5LDk4NzgzMDQ5NSwyMDc0MTY2MTI5LDE1NTA0
+NDEzN119
 -->
