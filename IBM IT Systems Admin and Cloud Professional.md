@@ -110,12 +110,13 @@ Monitoring reports --> "Is the service running?"
 6. DNS -> Ping or `nslookup` a hostname like `google.com`. If the IP works but the name fails, it's a DNS problem.
 7. Path/application -> Use `tracert` or `traceroute` and check a specific port or service. 
 
-Questioning users productively:
+**Questioning users productively:**
 * Identify the exact URL or name the user entered. 
 * Ask what exactly the user is seeing: a timeout, certificate warning, error page, or a blank page.
-* Ask where the user is located for access: in office, at home, o
+* Ask where the user is located for access: in office, at home, on a VPN?
+* Identify if any nearby users are experiencing the same problem.
 <!--stackedit_data:
-eyJoaXN0b3J5IjpbLTE5MzQ1NDQ2NDgsLTgyNDc5MDM1OSwtMj
+eyJoaXN0b3J5IjpbLTEzMzUyMTI3MDcsLTgyNDc5MDM1OSwtMj
 AxMjM4OTc3OCwxOTY1NjA2Njc5LC0yMDE5NjYyMTY1LDk1NDQ2
 NjgxMCwxMjA2Njc4MzM3LC0xMTE3ODM0MTQsNTI5NDI0MjUsLT
 E5OTE2MTQwNywxMTI3MTYzNTgxLC0xNTk4OTIzMDcsOTk5NTky
