@@ -133,13 +133,14 @@ Quick terminology:
 * **Working directory:** The shell's current location in the file system.
 	*  
 * **Built-in:** A command the shell performs on its own without starting a separate program. 
+	* `help` or `GetHelp`
 
 <!--stackedit_data:
-eyJoaXN0b3J5IjpbLTE2OTQyNDg4MTUsLTE1NjIwNzk5NTEsLT
-c2MDY5Njg5NiwtMTMzNTIxMjcwNywtODI0NzkwMzU5LC0yMDEy
-Mzg5Nzc4LDE5NjU2MDY2NzksLTIwMTk2NjIxNjUsOTU0NDY2OD
-EwLDEyMDY2NzgzMzcsLTExMTc4MzQxNCw1Mjk0MjQyNSwtMTk5
-MTYxNDA3LDExMjcxNjM1ODEsLTE1OTg5MjMwNyw5OTk1OTI1MD
-QsLTE4OTM3NzQ3NDgsMjg4OTc4NzA1LC0xMzI0MzU0NzEzLC0z
-ODI1OTU2ODldfQ==
+eyJoaXN0b3J5IjpbNDkyNTY1Mzk0LC0xNjk0MjQ4ODE1LC0xNT
+YyMDc5OTUxLC03NjA2OTY4OTYsLTEzMzUyMTI3MDcsLTgyNDc5
+MDM1OSwtMjAxMjM4OTc3OCwxOTY1NjA2Njc5LC0yMDE5NjYyMT
+Y1LDk1NDQ2NjgxMCwxMjA2Njc4MzM3LC0xMTE3ODM0MTQsNTI5
+NDI0MjUsLTE5OTE2MTQwNywxMTI3MTYzNTgxLC0xNTk4OTIzMD
+csOTk5NTkyNTA0LC0xODkzNzc0NzQ4LDI4ODk3ODcwNSwtMTMy
+NDM1NDcxM119
 -->
