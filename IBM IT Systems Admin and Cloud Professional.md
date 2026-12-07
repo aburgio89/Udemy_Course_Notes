@@ -129,15 +129,16 @@ Quick terminology:
 * **Shell:** The program that interprets the commands you type. 
 	* Shells parse lines in order.
 	* Shells only accept exact syntax.
+	* Troubleshoot silence -> Run the command, interpret the silence, check your expectations.
 * **Working directory:** The shell's current location in the file system. 
 * **Built-in:** A command the shell performs on its own without starting a separate program. 
 
 <!--stackedit_data:
-eyJoaXN0b3J5IjpbMjE0MzI2OTE1MSwtNzYwNjk2ODk2LC0xMz
-M1MjEyNzA3LC04MjQ3OTAzNTksLTIwMTIzODk3NzgsMTk2NTYw
-NjY3OSwtMjAxOTY2MjE2NSw5NTQ0NjY4MTAsMTIwNjY3ODMzNy
-wtMTExNzgzNDE0LDUyOTQyNDI1LC0xOTkxNjE0MDcsMTEyNzE2
-MzU4MSwtMTU5ODkyMzA3LDk5OTU5MjUwNCwtMTg5Mzc3NDc0OC
-wyODg5Nzg3MDUsLTEzMjQzNTQ3MTMsLTM4MjU5NTY4OSw5ODc4
-MzA0OTVdfQ==
+eyJoaXN0b3J5IjpbLTE1NjIwNzk5NTEsLTc2MDY5Njg5NiwtMT
+MzNTIxMjcwNywtODI0NzkwMzU5LC0yMDEyMzg5Nzc4LDE5NjU2
+MDY2NzksLTIwMTk2NjIxNjUsOTU0NDY2ODEwLDEyMDY2NzgzMz
+csLTExMTc4MzQxNCw1Mjk0MjQyNSwtMTk5MTYxNDA3LDExMjcx
+NjM1ODEsLTE1OTg5MjMwNyw5OTk1OTI1MDQsLTE4OTM3NzQ3ND
+gsMjg4OTc4NzA1LC0xMzI0MzU0NzEzLC0zODI1OTU2ODksOTg3
+ODMwNDk1XX0=
 -->
