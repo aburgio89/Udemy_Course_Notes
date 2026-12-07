@@ -115,12 +115,17 @@ Monitoring reports --> "Is the service running?"
 * Ask what exactly the user is seeing: a timeout, certificate warning, error page, or a blank page.
 * Ask where the user is located for access: in office, at home, on a VPN?
 * Identify if any nearby users are experiencing the same problem.
+
+**Making an unfamiliar system describe itself:**
+* Identify the host before actings.
+* Confirm your working directory.
+* Understand the command's purpose.
 <!--stackedit_data:
-eyJoaXN0b3J5IjpbLTEzMzUyMTI3MDcsLTgyNDc5MDM1OSwtMj
-AxMjM4OTc3OCwxOTY1NjA2Njc5LC0yMDE5NjYyMTY1LDk1NDQ2
-NjgxMCwxMjA2Njc4MzM3LC0xMTE3ODM0MTQsNTI5NDI0MjUsLT
-E5OTE2MTQwNywxMTI3MTYzNTgxLC0xNTk4OTIzMDcsOTk5NTky
-NTA0LC0xODkzNzc0NzQ4LDI4ODk3ODcwNSwtMTMyNDM1NDcxMy
-wtMzgyNTk1Njg5LDk4NzgzMDQ5NSwyMDc0MTY2MTI5LDE1NTA0
-NDEzN119
+eyJoaXN0b3J5IjpbLTE0NTQ3MTIwNiwtMTMzNTIxMjcwNywtOD
+I0NzkwMzU5LC0yMDEyMzg5Nzc4LDE5NjU2MDY2NzksLTIwMTk2
+NjIxNjUsOTU0NDY2ODEwLDEyMDY2NzgzMzcsLTExMTc4MzQxNC
+w1Mjk0MjQyNSwtMTk5MTYxNDA3LDExMjcxNjM1ODEsLTE1OTg5
+MjMwNyw5OTk1OTI1MDQsLTE4OTM3NzQ3NDgsMjg4OTc4NzA1LC
+0xMzI0MzU0NzEzLC0zODI1OTU2ODksOTg3ODMwNDk1LDIwNzQx
+NjYxMjldfQ==
 -->
