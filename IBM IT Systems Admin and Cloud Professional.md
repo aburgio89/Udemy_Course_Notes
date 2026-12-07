@@ -130,15 +130,16 @@ Quick terminology:
 	* Shells parse lines in order.
 	* Shells only accept exact syntax.
 	* Troubleshoot silence -> Run the command, interpret the silence, check your expectations.
-* **Working directory:** The shell's current location in the file system. 
+* **Working directory:** The shell's current location in the file system.
+	*  
 * **Built-in:** A command the shell performs on its own without starting a separate program. 
 
 <!--stackedit_data:
-eyJoaXN0b3J5IjpbLTE1NjIwNzk5NTEsLTc2MDY5Njg5NiwtMT
-MzNTIxMjcwNywtODI0NzkwMzU5LC0yMDEyMzg5Nzc4LDE5NjU2
-MDY2NzksLTIwMTk2NjIxNjUsOTU0NDY2ODEwLDEyMDY2NzgzMz
-csLTExMTc4MzQxNCw1Mjk0MjQyNSwtMTk5MTYxNDA3LDExMjcx
-NjM1ODEsLTE1OTg5MjMwNyw5OTk1OTI1MDQsLTE4OTM3NzQ3ND
-gsMjg4OTc4NzA1LC0xMzI0MzU0NzEzLC0zODI1OTU2ODksOTg3
-ODMwNDk1XX0=
+eyJoaXN0b3J5IjpbLTE2OTQyNDg4MTUsLTE1NjIwNzk5NTEsLT
+c2MDY5Njg5NiwtMTMzNTIxMjcwNywtODI0NzkwMzU5LC0yMDEy
+Mzg5Nzc4LDE5NjU2MDY2NzksLTIwMTk2NjIxNjUsOTU0NDY2OD
+EwLDEyMDY2NzgzMzcsLTExMTc4MzQxNCw1Mjk0MjQyNSwtMTk5
+MTYxNDA3LDExMjcxNjM1ODEsLTE1OTg5MjMwNyw5OTk1OTI1MD
+QsLTE4OTM3NzQ3NDgsMjg4OTc4NzA1LC0xMzI0MzU0NzEzLC0z
+ODI1OTU2ODldfQ==
 -->
