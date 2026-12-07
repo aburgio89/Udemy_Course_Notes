@@ -120,8 +120,12 @@ Monitoring reports --> "Is the service running?"
 * Identify the host before actings.
 * Confirm your working directory.
 * Understand the command's purpose.
+* Guiding frameworks:
+	* NIST Control Catalog
+	* Shell Documentation
+* Host -> Account -> Directory -> Command -> Output
 <!--stackedit_data:
-eyJoaXN0b3J5IjpbLTE0NTQ3MTIwNiwtMTMzNTIxMjcwNywtOD
+eyJoaXN0b3J5IjpbLTc2MDY5Njg5NiwtMTMzNTIxMjcwNywtOD
 I0NzkwMzU5LC0yMDEyMzg5Nzc4LDE5NjU2MDY2NzksLTIwMTk2
 NjIxNjUsOTU0NDY2ODEwLDEyMDY2NzgzMzcsLTExMTc4MzQxNC
 w1Mjk0MjQyNSwtMTk5MTYxNDA3LDExMjcxNjM1ODEsLTE1OTg5
