@@ -124,12 +124,18 @@ Monitoring reports --> "Is the service running?"
 	* NIST Control Catalog
 	* Shell Documentation
 * Host -> Account -> Directory -> Command -> Output
+
+Quick terminology:
+* **Shell:** The program that interprets the commands you type. 
+* **Working directory:** The shell's current location in the file system. 
+* Built-in: 
+
 <!--stackedit_data:
-eyJoaXN0b3J5IjpbLTc2MDY5Njg5NiwtMTMzNTIxMjcwNywtOD
-I0NzkwMzU5LC0yMDEyMzg5Nzc4LDE5NjU2MDY2NzksLTIwMTk2
-NjIxNjUsOTU0NDY2ODEwLDEyMDY2NzgzMzcsLTExMTc4MzQxNC
-w1Mjk0MjQyNSwtMTk5MTYxNDA3LDExMjcxNjM1ODEsLTE1OTg5
-MjMwNyw5OTk1OTI1MDQsLTE4OTM3NzQ3NDgsMjg4OTc4NzA1LC
-0xMzI0MzU0NzEzLC0zODI1OTU2ODksOTg3ODMwNDk1LDIwNzQx
-NjYxMjldfQ==
+eyJoaXN0b3J5IjpbLTEwMjgxNjYyMDYsLTc2MDY5Njg5NiwtMT
+MzNTIxMjcwNywtODI0NzkwMzU5LC0yMDEyMzg5Nzc4LDE5NjU2
+MDY2NzksLTIwMTk2NjIxNjUsOTU0NDY2ODEwLDEyMDY2NzgzMz
+csLTExMTc4MzQxNCw1Mjk0MjQyNSwtMTk5MTYxNDA3LDExMjcx
+NjM1ODEsLTE1OTg5MjMwNyw5OTk1OTI1MDQsLTE4OTM3NzQ3ND
+gsMjg4OTc4NzA1LC0xMzI0MzU0NzEzLC0zODI1OTU2ODksOTg3
+ODMwNDk1XX0=
 -->
