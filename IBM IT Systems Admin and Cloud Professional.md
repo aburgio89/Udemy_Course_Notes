@@ -131,16 +131,15 @@ Quick terminology:
 	* Shells only accept exact syntax.
 	* Troubleshoot silence -> Run the command, interpret the silence, check your expectations.
 * **Working directory:** The shell's current location in the file system.
-	*  
 * **Built-in:** A command the shell performs on its own without starting a separate program. 
-	* `help` or `GetHelp`
+	* `man`help` or `Get-Help`
 
 <!--stackedit_data:
-eyJoaXN0b3J5IjpbNDkyNTY1Mzk0LC0xNjk0MjQ4ODE1LC0xNT
-YyMDc5OTUxLC03NjA2OTY4OTYsLTEzMzUyMTI3MDcsLTgyNDc5
-MDM1OSwtMjAxMjM4OTc3OCwxOTY1NjA2Njc5LC0yMDE5NjYyMT
-Y1LDk1NDQ2NjgxMCwxMjA2Njc4MzM3LC0xMTE3ODM0MTQsNTI5
-NDI0MjUsLTE5OTE2MTQwNywxMTI3MTYzNTgxLC0xNTk4OTIzMD
-csOTk5NTkyNTA0LC0xODkzNzc0NzQ4LDI4ODk3ODcwNSwtMTMy
-NDM1NDcxM119
+eyJoaXN0b3J5IjpbMTAyMzc0MDc1NywtMTY5NDI0ODgxNSwtMT
+U2MjA3OTk1MSwtNzYwNjk2ODk2LC0xMzM1MjEyNzA3LC04MjQ3
+OTAzNTksLTIwMTIzODk3NzgsMTk2NTYwNjY3OSwtMjAxOTY2Mj
+E2NSw5NTQ0NjY4MTAsMTIwNjY3ODMzNywtMTExNzgzNDE0LDUy
+OTQyNDI1LC0xOTkxNjE0MDcsMTEyNzE2MzU4MSwtMTU5ODkyMz
+A3LDk5OTU5MjUwNCwtMTg5Mzc3NDc0OCwyODg5Nzg3MDUsLTEz
+MjQzNTQ3MTNdfQ==
 -->
